@@ -79,6 +79,71 @@
             android:layout_marginTop="16dp"
             android:text="Калибровка" />
 
+
+
+
+
+        <TextView
+            android:id="@+id/tvBluetoothStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Bluetooth: не активен"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvWifiStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Wi-Fi: не активен"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnScanBluetooth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Сканировать Bluetooth" />
+        <Button
+            android:id="@+id/btnEnableBluetooth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Включить Bluetooth" />
+
+        <Button
+            android:id="@+id/btnScanWifi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Сканировать Wi-Fi" />
+
+        <Button
+            android:id="@+id/btnEnableWifi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Включить Wi-Fi" />
+
+        <TextView
+            android:id="@+id/tvBluetoothDevices"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Bluetooth: нет данных"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvWifiNetworks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Wi-Fi: нет данных"
+            android:textSize="14sp" />
+
+
+
     </LinearLayout>
 
 </ScrollView>
